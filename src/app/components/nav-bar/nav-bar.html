@@ -1,0 +1,15 @@
+ <nav>
+  <h1 class="logo">J66</h1>
+  <input type="search" placeholder="Search...">
+
+  @if(!loggedIn) {
+   <div class="auth-container">
+     <button (click)="showLogin()">Login</button>
+    <button (click)="showSignup()">Sign up</button>
+   </div>
+  }
+  @else
+  {
+    <!-- <profile-component></profile-component> -->
+  }
+</nav>

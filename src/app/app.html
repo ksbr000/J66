@@ -1,0 +1,20 @@
+<body>
+<app-nav-bar></app-nav-bar>
+  <div class="main-container">
+  <router-outlet></router-outlet>
+</div>
+
+@if(loginCard || signUpCard)
+{
+  <div class="modal-backdrop" (click)="closeModal()"></div>
+
+  <div class="modal-container" >
+    @if(loginCard) {
+      <app-login></app-login>
+    }
+    @else if(signUpCard) {
+      <app-signup></app-signup>
+    }
+  </div>
+}
+</body>
