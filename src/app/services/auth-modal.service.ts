@@ -20,4 +20,4 @@ export class AuthModalService {
   close() {
     this._current.set(null);
   }
-}
+} 

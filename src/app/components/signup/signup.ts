@@ -1,4 +1,5 @@
 import { Component } from '@angular/core';
+import { AuthModalService } from '../../services/auth-modal.service';
 
 @Component({
   selector: 'app-signup',
@@ -7,5 +8,9 @@ import { Component } from '@angular/core';
   styleUrl: './signup.css',
 })
 export class Signup {
+  constructor(private authModalService: AuthModalService) {}
 
+  openLogin() {
+    this.authModalService.openLogin();
+  }
 }

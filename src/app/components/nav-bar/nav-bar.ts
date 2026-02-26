@@ -1,9 +1,10 @@
 import { Component } from '@angular/core';
 import { AuthModalService } from '../../services/auth-modal.service';
+import { RouterLink } from '@angular/router';
 
 @Component({
   selector: 'app-nav-bar',
-  imports: [],
+  imports: [RouterLink],
   templateUrl: './nav-bar.html',
   styleUrl: './nav-bar.css',
 })

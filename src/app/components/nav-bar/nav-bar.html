@@ -1,15 +1,19 @@
- <nav>
+<nav>
   <h1 class="logo">J66</h1>
   <input type="search" placeholder="Search...">
+  <a routerLink="/home" routerLinkActive="active-link">Home</a>
+  <a routerLink="/services" routerLinkActive="active-link">Services</a>
+  <a routerLink="/about" routerLinkActive="active-link">About</a>
+  <a routerLink="/contact" routerLinkActive="active-link">Contact</a>
 
   @if(!loggedIn) {
-   <div class="auth-container">
-     <button (click)="showLogin()">Login</button>
+  <div class="auth-container">
+    <button (click)="showLogin()">Login</button>
     <button (click)="showSignup()">Sign up</button>
-   </div>
+  </div>
   }
   @else
   {
-    <!-- <profile-component></profile-component> -->
+  <!-- <profile-component></profile-component> -->
   }
 </nav>
